@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Modern Quotmarks Replacer
  * Description:       Disables wptexturize so quotation marks, dashes and ellipses stay as typed in every WordPress output: content, titles, comments, feeds, REST and the admin.
- * Version:           1.1.9
+ * Version:           1.1.10
  * Requires at least: 7.0
  * Tested up to:      7.1
  * Requires PHP:      8.0
